@@ -26,6 +26,8 @@ Visit **[mctoolbox.net](https://mctoolbox.net)** to use the tools directly in yo
   - [server.properties Generator & Editor](https://mctoolbox.net/server-properties) - edit or import existing Java server configs
   - [Server & File Tools](https://mctoolbox.net/tools/server) - start scripts, RAM calculator, whitelist JSON, `plugin.yml`, MiniMessage, and MOTD builders
 
+The complete list of tools, grouped by task, is in [Awesome Minecraft Online Tools](https://github.com/gionui68/awesome-minecraft-online-tools).
+
 ## Reporting a Bug or Requesting a Tool
 
 - **Found a bug** (wrong recipe/spawn data, broken 3D schematic texture, conversion error, or outdated Minecraft version data)? [Open a Bug Report](../../issues/new?template=bug_report.md).
