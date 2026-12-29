@@ -4,6 +4,23 @@ Public release history of tools, features, and Minecraft version updates on [MC 
 
 ---
 
+## 2026-12
+
+### Minecraft Java 26.4 / 26.4.1 & Bedrock 26.70 Support
+- **Version & Pack Metadata Rollout** *(2026-12-20 - 2026-12-29)*: Updated registries and generators across [MC Toolbox](https://mctoolbox.net) for Minecraft Java `26.4` (DataVersion `5136`, protocol `778`), Java `26.4.1` (DataVersion `5141`, protocol `779`), and Bedrock `26.70` (`1.26.70.3`). Resource pack format `[104, 0]` (`104.0`) and data pack format `[129, 0]` (`129.0`) are live in [Minecraft Java Version List](https://mctoolbox.net/minecraft-versions) and [pack.mcmeta Generator](https://mctoolbox.net/pack-mcmeta).
+- **Updated Registries**: Expanded item and block datasets to `1,685` items and `1,311` blocks (including `Packed Ice Bricks` and `Snow Bricks`), plus `769` block property entries and `1,991` sound events.
+
+### Major Tool Upgrades
+- **Datapack Studio ([/datapack-studio](https://mctoolbox.net/datapack-studio))**: Added multi-version folder-name migration (`functions`/`function`, `loot_tables`/`loot_table`), starter templates wired to `#minecraft:load`, live JSON validation, and `pack_format` `129.0` export for Java `26.4` and `26.4.1`.
+- **Give Command Generator ([/give](https://mctoolbox.net/give))**: Expanded Java data component support to `123` components alongside full Bedrock `/give` component output.
+- **Minecraft Schematic Converter ([/minecraft-schematic-converter](https://mctoolbox.net/minecraft-schematic-converter))**: Added `{id, properties}` NBT blockstate palette handling (Java `26.3` / `5006` and newer), `Packed Ice Bricks` and `Snow Bricks` texture and block mapping, and filtered non-block item IDs out of block replacement lists.
+- **Pack Converter ([/pack-converter](https://mctoolbox.net/pack-converter))**: Added `.mcaddon` handling and browser-side 32-bit BGRA `.tga` to `.png` texture conversion for Java-Bedrock pack workflows.
+- **MRPack to ZIP Converter ([/mrpack-to-zip](https://mctoolbox.net/mrpack-to-zip))**: Added Launcher ZIP and Server ZIP packaging modes, Modrinth project ID/slug lookup with version picker, and `pack-info.json` metadata output.
+- **Crash Report Analyzer ([/crash-report-analyzer](https://mctoolbox.net/crash-report-analyzer))**: Expanded Java 25 runtime, Fabric/NeoForge/Forge loader, and mod dependency diagnostic rules.
+- **DAT Editor ([/dat-editor](https://mctoolbox.net/dat-editor)) & Display Entity Generator ([/display-entity](https://mctoolbox.net/display-entity))**: Fixed numeric `DataVersion` lookup for `5141` (`26.4.1`) and version-aware block filtering when switching between Java `26.4` and `26.3`.
+
+---
+
 ## 2026-11
 
 ### New Tools
