@@ -19,6 +19,10 @@ Public release history of tools, features, and Minecraft version updates on [MC 
 - **Crash Report Analyzer ([/crash-report-analyzer](https://mctoolbox.net/crash-report-analyzer))**: Expanded Java 25 runtime, Fabric/NeoForge/Forge loader, and mod dependency diagnostic rules.
 - **DAT Editor ([/dat-editor](https://mctoolbox.net/dat-editor)) & Display Entity Generator ([/display-entity](https://mctoolbox.net/display-entity))**: Fixed numeric `DataVersion` lookup for `5141` (`26.4.1`) and version-aware block filtering when switching between Java `26.4` and `26.3`.
 
+### Share schematic collections
+
+- Links to the [schematic library](https://mctoolbox.net/schematics?utm_source=github&utm_medium=referral&utm_campaign=schematics&utm_content=changelog), [base collection](https://mctoolbox.net/schematics/base?utm_source=github&utm_medium=referral&utm_campaign=schematics&utm_content=changelog) and [castle collection](https://mctoolbox.net/schematics/castles?utm_source=github&utm_medium=referral&utm_campaign=schematics&utm_content=changelog) now use a render from each collection as the share image. Open a build to check its dimensions and materials before downloading.
+
 ---
 
 ## 2026-11
